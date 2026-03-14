@@ -1,4 +1,4 @@
-package com.ems.comments.comment.service;
+package com.ems.comments;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
